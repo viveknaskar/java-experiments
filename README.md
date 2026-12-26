@@ -27,6 +27,18 @@ To run this project, you need the following:
 - **StringExamples**: Explores common string manipulation techniques.
 - **TryCatchFinallyExample**: Demonstrates proper use of exception handling in Java.
 
+## Projects in their own folders
+
+| Folder | What it does |
+| --- | --- |
+| [java-multithreading](java-multithreading) | Examples of threads, locks, semaphores, thread pools and deadlocks |
+| [banking-app](banking-app) | A basic bank account app that reads account holders from a CSV file |
+| [email-administration-app](email-administration-app) | Creates company email addresses and random passwords |
+| [encryptor-demo](encryptor-demo) | Encrypts and decrypts text with AES |
+| [pdf-generator](pdf-generator) | Creates PDFs and reads text from them with Apache PDFBox |
+
+`encryptor-demo` and `pdf-generator` have their own `pom.xml`. Run Maven from inside those folders.
+
 ## Java Class Files
 
 - [AdapterExample.java](src/main/java/com/javaexperiments/AdapterExample.java)
